@@ -1,0 +1,14 @@
+[project]
+name = "gsuid-plugin-gscore-newapi"
+version = "1.0.0"
+description = "NewAPI 一体化插件：额度与消耗看板、AI 令牌模型路由、NAI 调用统计"
+requires-python = ">=3.11,<4.0"
+dependencies = []
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
